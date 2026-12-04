@@ -2,7 +2,7 @@
 
 Flappy NEAT is a Flappy Bird game you can either play yourself or hand over to a population of small neural networks that learn to play it through NEAT, the NeuroEvolution of Augmenting Topologies method that Kenneth Stanley and Risto Miikkulainen published in 2002. Everything, including the evolution, runs in the browser as static files, which means there is no server to keep alive and nothing to cold-start, and it is also why an earlier version that ran NEAT in Python behind a WebSocket never worked on Vercel, since Vercel's functions don't hold those connections open.
 
-The live site is at [project-flappy-bird-neat-evolution.vercel.app](https://project-flappy-bird-neat-evolution.vercel.app), and its [How it works](https://project-flappy-bird-neat-evolution.vercel.app/method.html) page explains the method in more depth and makes the argument summarised at the end of this file.
+The live site is at [charliehubbard.org/flappy-neat](https://www.charliehubbard.org/flappy-neat), and its [How it works](https://www.charliehubbard.org/flappy-neat/method.html) page explains the method in more depth and makes the argument summarised at the end of this file.
 
 ## What it does
 
