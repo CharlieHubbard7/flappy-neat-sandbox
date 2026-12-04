@@ -6,6 +6,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.charliehubbard.org/flappy-neat",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://www.charliehubbard.org/flappy-neat/:path*",
       "permanent": true
